@@ -1,0 +1,19 @@
+{
+  "ultralytics_version": "8.3.221",
+  "vendor_commit": "e544db43838fd058370cad216bf82a7639f29b35",
+  "source_type": "independent unmodified vendor copy plus custom trainer/model/loss",
+  "initial_weight_sha256": "85a76fe86dd8afe384648546b56a7a78580c7cb7b404fc595f97969322d502d5",
+  "code_sha256": {
+    "train.py": "5eee18fa225c847e7dc641fdd49245cb2914514895453de5eb009cabba6f5393",
+    "evaluate.py": "2570baa4f4b2d1c65cce5bea85e4b312441f1f86eb97a599eecf31409e7f11fc",
+    "dr_yolo/__init__.py": "d264766921d86f986ba567834c403b0808d6f799d6a9089f02ccd20e800c1edc",
+    "dr_yolo/boundary.py": "8dc3074d16752d7773ee7cfc4b229e1b3036702adacf18b3c01dfe7e80221b95",
+    "dr_yolo/config.py": "8af99b3f171a0a709b59a0abfff6726eec2a20f7dcc00785f7d2076bd1586283",
+    "dr_yolo/degradation.py": "c300e18b12c7ea135bffb4d233bb6bc553d2389883f097c484df3c27da0edeb2",
+    "dr_yolo/loss.py": "febda6d2f27e660d93bf3f01f93a8d3ad0a94c04faaf00e27e6b738b0825f895",
+    "dr_yolo/trainer.py": "494465c6aff06983c3f9250b0a110a50b6cbbc7d1ce303aceb0c59a5e96d9de5",
+    "tests/test_boundaries.py": "5e691627332b3b3a65cc93305499745326afe9e292d36edc3cde408786873fcb",
+    "run_formal.py": "dd36b2efaacfbff5701585b617acf26ee68e8cc346e4e9b6c42bafebe811e782"
+  },
+  "method_document_sha256": "7750e596654bc92db084225a6a7c74006954ccbc16585a1785504bc96f14fdb6"
+}
